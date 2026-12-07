@@ -433,7 +433,7 @@ export default function App() {
             </span>
           </div>
           <h1 className="max-w-2xl text-2xl font-bold tracking-tight text-slate-900 [text-wrap:balance] sm:text-3xl">
-            나는 지구의 왕이다
+            지진
           </h1>
           <p className="max-w-3xl text-sm leading-relaxed text-slate-600 sm:text-base">
             미국 지질조사국(USGS)이 공개한 규모 2.5 이상 지진 관측 자료와 판 경계
