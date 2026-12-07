@@ -1,0 +1,35 @@
+@import "tailwindcss";
+
+@layer base {
+  html {
+    font-family: "Plus Jakarta Sans", "Noto Sans KR", -apple-system, BlinkMacSystemFont, sans-serif;
+  }
+
+  .font-mono {
+    font-family: "IBM Plex Mono", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  }
+}
+
+/* Ensure Tailwind base img max-width does not break Leaflet map tiles */
+.leaflet-container img.leaflet-tile,
+.leaflet-container .leaflet-tile-pane img {
+  max-width: none !important;
+  max-height: none !important;
+}
+
+.leaflet-container {
+  font-family: "Plus Jakarta Sans", "Noto Sans KR", sans-serif;
+  background-color: #e2eef6;
+}
+
+.leaflet-control-attribution {
+  font-size: 12px !important;
+  background-color: rgba(255, 255, 255, 0.92) !important;
+  color: #334155 !important;
+  padding: 2px 8px !important;
+}
+
+.leaflet-control-attribution a {
+  color: #0369a1 !important;
+  text-decoration: underline;
+}
